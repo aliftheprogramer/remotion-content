@@ -1,0 +1,15 @@
+{
+  "file": "/home/alif/projek-alif/konten-lagu-alip/december-crimson-crash-revisi-5s.mp4",
+  "bytes": 47341085,
+  "sha256": "32f599fb24bd1fd58e6629d1184e62f803bf8f482ce1466971c817c50721be6f",
+  "video": "H.264 1080x1920 60fps 2548 frames 42.466667 seconds",
+  "audio": "AAC 48000Hz",
+  "containerDuration": 42.474,
+  "decodeExit": 0,
+  "encodedFrameReview": {
+    "299": "no opening lyric",
+    "300": "complete penis clearly visible",
+    "1500": "later lyric retained",
+    "2400": "outro retained"
+  }
+}

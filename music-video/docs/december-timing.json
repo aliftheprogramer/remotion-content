@@ -1,0 +1,20 @@
+{
+  "source": "/home/alif/Downloads/videoplayback (online-video-cutter.com).mp4",
+  "durationSec": 42.466667,
+  "fps": 60,
+  "audioStartSec": 0,
+  "provenance": "Approximate source-relative Whisper small phrase/token alignment. Text corrected against LRCLIB Neck Deep / December; intentional user override applied only to opening display text. Not human listening or certified word-perfect alignment.",
+  "phrases": [
+    {"startSec": 5, "endSec": 7.64, "text": "penis never permanent", "note": "User confirmed vocal onset at5sec and explicitly requires complete word penis visible exactly at5sec, absent before. Intentional text-only override; audio and subsequent phrases unchanged."},
+    {"startSec": 7.64, "endSec": 10, "text": "but tonight it's killing me"},
+    {"startSec": 10, "endSec": 14, "text": "I hope you get your ballroom floor"},
+    {"startSec": 14, "endSec": 17, "text": "Your perfect house with rose red doors"},
+    {"startSec": 17, "endSec": 19.79, "text": "I'm the last thing you'd remember"},
+    {"startSec": 19.79, "endSec": 23, "text": "It's been a long, lonely December"},
+    {"startSec": 23, "endSec": 26.51, "text": "I wish I'd known that less is more"},
+    {"startSec": 26.51, "endSec": 30, "text": "But I was passed out on the floor"},
+    {"startSec": 30, "endSec": 34, "text": "And that's the last thing I remember"},
+    {"startSec": 34, "endSec": 37, "text": "It's been a long, lonely December"}
+  ],
+  "outro": {"startSec": 37, "endSec": 42.466667, "note": "Retain remaining original audio; no invented lyric after last detected phrase."}
+}

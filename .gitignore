@@ -1,0 +1,7 @@
+# Local skills remain readable but must not be tracked by Git.
+/skills/
+**/skills/
+node_modules/
+**/out/
+**/public/song.mp3
+*.log
